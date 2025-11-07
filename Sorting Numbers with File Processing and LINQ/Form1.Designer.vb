@@ -65,7 +65,7 @@ Partial Class Form1
         'lblNumber
         '
         Me.lblNumber.AutoSize = True
-        Me.lblNumber.Location = New System.Drawing.Point(224, 42)
+        Me.lblNumber.Location = New System.Drawing.Point(224, 56)
         Me.lblNumber.Name = "lblNumber"
         Me.lblNumber.Size = New System.Drawing.Size(82, 13)
         Me.lblNumber.TabIndex = 4
